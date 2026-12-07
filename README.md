@@ -17,7 +17,7 @@ Project Files
 capstone_nicholas.py — Python analysis script
 data/ — Original and cleaned datasets
 charts/ — Generated analysis visualizations
-Accounts_Payable_Analysis_Report.pdf — Final written report
+accounting_capstone_report.pdf — Final written report
 How to Run
 Install Python 3 and the required packages: pip install pandas matplotlib
 Download or clone this repository.
