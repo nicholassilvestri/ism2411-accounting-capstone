@@ -1,3 +1,4 @@
+[![Capstone Video](https://img.youtube.com/vi/LTwuZzTjaTc/0.jpg)](https://www.youtube.com/watch?v=LTwuZzTjaTc)
 ISM2411 Accounting Capstone — Accounts Payable Ledger Analysis
 
 Author: Nicholas Silvestri
