@@ -1,8 +1,7 @@
-[![Capstone Video](https://img.youtube.com/vi/LTwuZzTjaTc/0.jpg)](https://www.youtube.com/watch?v=LTwuZzTjaTc)
 ISM2411 Accounting Capstone — Accounts Payable Ledger Analysis
 
 Author: Nicholas Silvestri
-
+[![Capstone Video](https://img.youtube.com/vi/LTwuZzTjaTc/0.jpg)](https://www.youtube.com/watch?v=LTwuZzTjaTc)
 Project Overview
 
 This project analyzes a fictional accounts payable ledger containing 5,000 original invoice records. Python and pandas were used to clean the dataset, investigate data quality issues, and answer five business questions involving vendor spending, payment delays, duplicate invoices, spending trends, and large invoice concentration.
